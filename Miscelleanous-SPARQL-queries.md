@@ -20,4 +20,4 @@ Storing these until I find a better place to put them:
 
 [Project Gutenberg Authors, with OLID if available, ordered by number of external identifiers](https://w.wiki/7LzE)
 
-[Horrible hacky way to get the lowest OLID numerically when there are more than one per item](https://w.wiki/7L$m)
+[Horrible hacky way to get the lowest OLID numerically when there are more than one per item](https://w.wiki/7L$s)
