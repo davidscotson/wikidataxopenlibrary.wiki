@@ -17,3 +17,5 @@ Storing these until I find a better place to put them:
 [Things (mostly short stories) that are "parts of" works with OL Work IDs](https://w.wiki/7LwS)
 
 [Open Library items with both a birth and death date](https://w.wiki/7Lxk)
+
+[Project Gutenberg Authors, with OLID if available, ordered by number of external identifiers](https://w.wiki/7LzE)
