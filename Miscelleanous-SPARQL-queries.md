@@ -9,3 +9,5 @@ Storing these until I find a better place to put them:
 [Novelists with clickable wikipedia links](https://w.wiki/7Luu)
 
 [Books turned into films, with author and work OLIDs, ordered by film release date](https://w.wiki/7Lv7)
+
+[Comedian/writers who have english wikipedia pages but no OL author ID, ordered (roughly) by 'fame'](https://w.wiki/7LvF)
