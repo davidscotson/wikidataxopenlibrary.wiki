@@ -21,4 +21,6 @@ By using the Wikidata for Web extension and adding #wd:Q4115189 to the url, then
 
 <img width="1436" alt="Screenshot showing authors with and without wikidata links" src="https://github.com/davidscotson/wikidataxopenlibrary/assets/7288187/d9971e7d-0494-4572-848c-ad371d17b200">
 
+<img width="1008" alt="A second screenshot of author links" src="https://github.com/davidscotson/wikidataxopenlibrary/assets/7288187/3ebb272c-847c-48ec-85db-69dc5ea9fbad">
+
 
