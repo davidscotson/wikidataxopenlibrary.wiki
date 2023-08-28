@@ -13,3 +13,5 @@ Storing these until I find a better place to put them:
 [Comedian/writers who have english wikipedia pages but no OL author ID, ordered (roughly) by 'fame'](https://w.wiki/7LvF)
 
 [Book series found in ISFDB but not Librarything, with goodreads id if available, and a automatically generated search url](https://w.wiki/7Lw9)
+
+[Things (mostly short stories) that are "parts of" works with OL Work IDs](https://w.wiki/7LwS)
