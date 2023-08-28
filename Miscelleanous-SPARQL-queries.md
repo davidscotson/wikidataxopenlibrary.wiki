@@ -5,3 +5,5 @@ Storing these until I find a better place to put them:
 [Things that are 'part of the series' of a 'novel series', ordered by 'series ordinal'](https://w.wiki/7Lri)
 
 [Humans that have won some kind of 'literary award' and 'speak/write' in 'English' and have no OLID attached](https://w.wiki/7Lru)
+
+[Novelists with clickable wikipedia links](https://w.wiki/7Luu)
