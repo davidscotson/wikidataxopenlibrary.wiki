@@ -7,3 +7,5 @@ Storing these until I find a better place to put them:
 [Humans that have won some kind of 'literary award' and 'speak/write' in 'English' and have no OLID attached](https://w.wiki/7Lru)
 
 [Novelists with clickable wikipedia links](https://w.wiki/7Luu)
+
+[Books turned into films, with author and work OLIDs, ordered by film release date](https://w.wiki/7Lv7)
