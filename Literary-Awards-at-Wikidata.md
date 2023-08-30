@@ -12,4 +12,4 @@ Or [Nebula Award for Best Novel, at wikidata](https://www.wikidata.org/wiki/Q266
 
 [List of Award Winners by Date, lightly modified by me to show OLID](https://w.wiki/7Mq3)
 
-[Generate a link to create a new list on your account, from award winning works (you can change the ?username value to your own to make this work)](https://w.wiki/7MqA)
+[Generate a link to create a new list on your account, from award winning works (you can change the ?username value to your own to make this work)](https://w.wiki/7MqA) *This creates a list but currently errors on save, not sure why*
