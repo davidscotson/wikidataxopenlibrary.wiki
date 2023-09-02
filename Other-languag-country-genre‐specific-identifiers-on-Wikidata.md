@@ -8,6 +8,11 @@ Mix'n'Match tool for community mapping to wikidata: <https://mix-n-match.toolfor
 
 Queries like tha above can be the focus of mini-projects of interested groups, those interested in Czech literature in this case, but other identifiers include:
 
+* [Alabama Authors ID](https://www.wikidata.org/wiki/Property:P11831)
+* [Database of Photography Books profile ID](https://www.wikidata.org/wiki/Property:P11570)
+* [Literature Ireland ID](https://www.wikidata.org/wiki/Property:P5542)
+* [Original Esperanto Literature author ID](https://www.wikidata.org/wiki/Property:P10149)
+
 Lists can be found here:
 
 https://www.wikidata.org/wiki/Talk:Q55650689
