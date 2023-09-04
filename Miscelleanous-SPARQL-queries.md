@@ -20,4 +20,6 @@ Storing these until I find a better place to put them:
 
 [Project Gutenberg Authors, with OLID if available, ordered by number of external identifiers](https://w.wiki/7LzE)
 
+[Most famous graphic novels in Wikidata with Open Library ID when available, ordered by no. statuments](https://w.wiki/7Ptb)
+
 [Horrible hacky way to get the lowest OLID numerically when there are more than one per item](https://w.wiki/7L$s)
