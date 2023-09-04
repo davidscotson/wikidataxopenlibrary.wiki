@@ -5,3 +5,5 @@ For use with Wikidata for Web to find authors not yet linked to Wikidata.
 [Subject: New York Times bestseller, summary (maintained by bot, I think)](https://openlibrary.org/subjects/new_york_times_bestseller)
 
 [Generic search for subject tag "New York Times Bestseller", ordered by edition count, with page skip to find rarer items not on summary](https://openlibrary.org/search?q=subject%3Anew_york_times_bestseller&page=6&mode=everything&sort=editions)
+
+[People born in the 18th Century with no death dates recorded in Open Library(https://openlibrary.org/search/authors?q=%28birth_date%3A181%2A+OR+birth_date%3A182%2A+OR+birth_date%3A183%2A+OR+birth_date%3A184%2A+OR+birth_date%3A185%2A+OR+birth_date%3A186%2A+OR+birth_date%3A187%2A+OR+birth_date%3A188%2A+OR+birth_date%3A189%2A+OR+birth_date%3A190%2A%29+AND+NOT+death_date%3A%2A&sort=work_count+desc)
