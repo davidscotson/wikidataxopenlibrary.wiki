@@ -2,7 +2,7 @@ The most famous authors, at least in the english speaking world are generally al
 
 A good place to start is your Open Library reading stats pages, as they will use wikidata connections to display demographic information about the author's you have marked as read or to read.
 
-https://openlibrary.org/people/<youraccount>/books/currently-reading/stats
+https://openlibrary.org/people/~youraccount~/books/currently-reading/stats
 
 If the graphs say "X works excluded due to missing data" then you can expand to see the specific author's that it doesn't have data for. This can either be because they are not linked, or because the wikidata entry is missing the specific info used in that graph (e.g. country of citizenship).
 
