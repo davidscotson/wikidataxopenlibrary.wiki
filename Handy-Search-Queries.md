@@ -8,4 +8,6 @@ For use with Wikidata for Web to find authors not yet linked to Wikidata.
 
 [People born in the 18th Century with no death dates recorded in Open Library](https://openlibrary.org/search/authors?q=%28birth_date%3A181%2A+OR+birth_date%3A182%2A+OR+birth_date%3A183%2A+OR+birth_date%3A184%2A+OR+birth_date%3A185%2A+OR+birth_date%3A186%2A+OR+birth_date%3A187%2A+OR+birth_date%3A188%2A+OR+birth_date%3A189%2A+OR+birth_date%3A190%2A%29+AND+NOT+death_date%3A%2A&sort=work_count+desc)
 
+[Note `birth_date:{1800 TO 1900}` sort of works, but gets confused by people with full d.o.b's who were born on the 18th and 19th of months](https://openlibrary.org/search/authors?q=birth_date%3A%7B1800+TO+1900%7D+AND+NOT+death_date%3A%2A&sort=work_count+desc)
+
 [People with death dates but no birth date, ordered by number of works. Many of these are undifferentiated dumping grounds](https://openlibrary.org/search/authors?q=death_date%3A%2A+AND+NOT+birth_date%3A%2A&sort=work_count+desc)
