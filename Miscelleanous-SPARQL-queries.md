@@ -23,3 +23,5 @@ Storing these until I find a better place to put them:
 [Most famous graphic novels in Wikidata with Open Library ID when available, ordered by no. statuments](https://w.wiki/7Ptb)
 
 [Horrible hacky way to get the lowest OLID numerically when there are more than one per item](https://w.wiki/7L$s)
+
+[People with birth/death dates, and Open Library subject:person but no Open Library Author ID (not all will actually need one)](https://w.wiki/7RvL)
