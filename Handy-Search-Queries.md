@@ -11,3 +11,5 @@ For use with Wikidata for Web to find authors not yet linked to Wikidata.
 [Note `birth_date:{1800 TO 1900}` sort of works, but gets confused by people with full d.o.b's who were born on the 18th and 19th of months](https://openlibrary.org/search/authors?q=birth_date%3A%7B1800+TO+1900%7D+AND+NOT+death_date%3A%2A&sort=work_count+desc)
 
 [People with death dates but no birth date, ordered by number of works. Many of these are undifferentiated dumping grounds](https://openlibrary.org/search/authors?q=death_date%3A%2A+AND+NOT+birth_date%3A%2A&sort=work_count+desc)
+
+[Books with "a biography of" in the title, but no subjects](https://openlibrary.org/search?q=title%3A%22a+biography+of%22+AND+NOT+subject%3A*&mode=everything&sort=editions)
